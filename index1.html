@@ -65,6 +65,40 @@
     ]
   }
   </script>
+
+    <style>
+        /* 7VENFOX FOOTER VERIFICATION BUTTONS */
+        .epic-footer .footer-verification-group {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 10px;
+            width: 100%;
+        }
+
+        .epic-footer .footer-verification-group .btn-primary {
+            max-width: 100%;
+            white-space: normal;
+            text-align: center;
+            line-height: 1.5;
+        }
+
+        /* Mobile Responsiveness */
+        @media (max-width: 768px) {
+            .epic-footer .footer-verification-group {
+                align-items: center;
+                width: 100%;
+                gap: 10px;
+            }
+
+            .epic-footer .footer-verification-group .btn-primary {
+                font-size: clamp(8px, 2.6vw, 10px) !important;
+                letter-spacing: 0.5px;
+                padding: 10px 12px !important;
+            }
+        }
+    </style>
+
 </head>
 
 <body>
@@ -574,7 +608,41 @@
           <div class="footer-brand">
             <h3>7VEN<span class="cyan-word">&lt;/&gt;</span>FOX</h3>
             <p>We engineer digital systems that expand discoverability, scale trust, and multiply your conversions.</p>
-            <a href="contact.html" class="btn-primary" style="padding: 10px 24px; font-size: 11px;">Let's Talk</a>
+            
+            <div class="footer-verification-group">
+
+                <a href="contact.html"
+                    class="btn-primary"
+                    style="padding: 10px 24px; font-size: 11px;">
+                    Let's Talk
+                </a>
+
+                <a href="https://clutch.co/profile/7venfox"
+                    class="btn-primary"
+                    style="padding: 10px 24px; font-size: 11px;"
+                    target="_blank"
+                    rel="noopener noreferrer">
+                    Verified on <strong>Clutch</strong>
+                </a>
+
+                <a href="https://www.goodfirms.co/company/7venfox"
+                    class="btn-primary"
+                    style="padding: 10px 24px; font-size: 11px;"
+                    target="_blank"
+                    rel="noopener noreferrer">
+                    Verified on <strong>GoodFirms</strong>
+                </a>
+
+                <a href="https://techbehemoths.com/company/7venfox"
+                    class="btn-primary"
+                    style="padding: 10px 24px; font-size: 11px;"
+                    target="_blank"
+                    rel="noopener noreferrer">
+                    Verified on <strong>TechBehemoths</strong>
+                </a>
+
+            </div>
+
           </div>
 
           <div>

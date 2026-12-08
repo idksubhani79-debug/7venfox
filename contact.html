@@ -65,6 +65,42 @@
       ]
     }
   </script>
+
+    <style>
+        /* FORCE VERTICAL FOOTER BADGE LAYOUT */
+        .epic-footer .footer-brand .footer-verification-group {
+            display: flex !important;
+            flex-direction: column !important;
+            align-items: flex-start !important;
+            gap: 10px !important;
+            width: 100%;
+        }
+
+        /* Remove old horizontal row wrappers */
+        .epic-footer .footer-verification-group .footer-verification-row {
+            display: contents !important;
+        }
+
+        .epic-footer .footer-brand .footer-verification-group > a.btn-primary {
+            display: block;
+            width: fit-content;
+            max-width: 100%;
+        }
+
+        /* Mobile */
+        @media (max-width: 768px) {
+            .epic-footer .footer-brand .footer-verification-group {
+                align-items: center !important;
+            }
+
+            .epic-footer .footer-brand .footer-verification-group > a.btn-primary {
+                font-size: clamp(8px, 2.6vw, 10px) !important;
+                letter-spacing: 0.5px;
+                padding: 10px 12px !important;
+            }
+        }
+    </style>
+
 </head>
 <body>
 
@@ -491,7 +527,41 @@
           <div class="footer-brand">
             <h3>7VEN<span class="cyan-word">&lt;/&gt;</span>FOX</h3>
             <p>We engineer digital systems that expand discoverability, scale trust, and multiply your conversions.</p>
-            <a href="contact.html" class="btn-primary" style="padding: 10px 24px; font-size: 11px;">Let's Talk</a>
+            
+            <div class="footer-verification-group">
+
+                <a href="contact.html"
+                    class="btn-primary"
+                    style="padding: 10px 24px; font-size: 11px;">
+                    Let's Talk
+                </a>
+
+                <a href="https://clutch.co/profile/7venfox"
+                    class="btn-primary"
+                    style="padding: 10px 24px; font-size: 11px;"
+                    target="_blank"
+                    rel="noopener noreferrer">
+                    Verified on <strong>Clutch</strong>
+                </a>
+
+                <a href="https://www.goodfirms.co/company/7venfox"
+                    class="btn-primary"
+                    style="padding: 10px 24px; font-size: 11px;"
+                    target="_blank"
+                    rel="noopener noreferrer">
+                    Verified on <strong>GoodFirms</strong>
+                </a>
+
+                <a href="https://techbehemoths.com/company/7venfox"
+                    class="btn-primary"
+                    style="padding: 10px 24px; font-size: 11px;"
+                    target="_blank"
+                    rel="noopener noreferrer">
+                    Verified on <strong>TechBehemoths</strong>
+                </a>
+
+            </div>
+
           </div>
 
           <div>
@@ -609,7 +679,7 @@ ${message}
         // Pre-build Links for 100% Reliable Delivery
         const gmailUrl = `https://mail.google.com/mail/?view=cm&fs=1&to=${recipientEmail}&su=${encodeURIComponent(subjectStr)}&body=${encodeURIComponent(currentBriefText)}`;
         const mailtoUrl = `mailto:${recipientEmail}?subject=${encodeURIComponent(subjectStr)}&body=${encodeURIComponent(currentBriefText)}`;
-        const whatsappUrl = `https://wa.me/17722371859?text=${encodeURIComponent('Hi 7venfox, I would like to initiate a project / book an appointment:\n\n' + currentBriefText)}`;
+        const whatsappUrl = `https://wa.me/447453418643?text=${encodeURIComponent('Hi 7venfox, I would like to initiate a project / book an appointment:\n\n' + currentBriefText)}`;
 
         sendGmailBtn.href = gmailUrl;
         sendMailtoBtn.href = mailtoUrl;
