@@ -2,15 +2,15 @@
 
 > High-performance website development, local SEO, and digital growth systems engineered specifically for UK tradesmen and small businesses.
 
-7venfox is a UK-focused digital agency headquartered at Nettles Terrace, Guildford, Surrey, GU1 4PA, United Kingdom. We build fast, mobile-first websites and deliver targeted local SEO strategies for trade professionals across England, Scotland, Wales, and Northern Ireland.
+7venfox is a UK-focused digital agency headquartered at Nettles Terrace, Guildford, Surrey, GU1 4PA, United Kingdom. We build fast, mobile-first websites and deliver targeted local SEO strategies for trade professionals across the United Kingdom.
 
-## Core Services
+## Core Services & Pages
 
-- **Web Design for Tradesmen:** Custom, mobile-first websites built for speed (95-99/100 PageSpeed scores), click-to-call friction reduction, instant quote forms, and local lead conversion.
-- **Local SEO & Google Business Profile (GBP) Optimisation:** Search visibility architecture designed to rank trade businesses in the Google Local 3-Pack and local organic search results.
-- **Website Development:** High-speed architectures built with clean semantic code, structured schema markup, and conversion-focused UX.
-- **Digital Branding & Media:** Professional visual identity, photo retouching, short/long-form video editing, and brand positioning for local businesses.
-- **AI Automation & Voice Chat:** 24/7 AI-powered voice qualification agents and CRM workflow automations.
+- [Home & Core Services](https://7venfox.co.uk/): Custom web design for UK tradesmen, small business SEO, and Google Business Profile setup.
+- [Case Studies & Portfolio](https://7venfox.co.uk/index1.html): Proven UK client systems across plumbing, pest control, fitness, and booking platforms.
+- [Contact & Strategy Call](https://7venfox.co.uk/contact.html): Book a free 15-minute consultation call with our UK web and SEO strategists.
+- [Privacy Policy](https://7venfox.co.uk/privacy-policy.html): UK GDPR and Data Protection Act 2018 compliant privacy policy.
+- [Terms of Service](https://7venfox.co.uk/terms-of-service.html): Clear terms covering website development, local SEO, and project delivery.
 
 ## Target Industries & Trades Served
 
@@ -21,31 +21,14 @@
 - Locksmiths & Security Installers
 - Pest Control Operators
 - Gardeners & Landscaping Services
-- Local UK SMEs & Service Companies
 
-## Proven Client Case Studies
+## Verified Profiles & Trust Entities
 
-- **Hydro Hero Plumbing:** 24/7 emergency plumbing platform with repair dispatch and automated scheduling (5,000+ clients served).
-- **SafeShield Pest Control:** Local service website delivering a +185% lift in quote enquiries and 99.4% client satisfaction.
-- **Skyvora Travel & Tours:** End-to-end booking platform delivering a +310% booking lift across 72+ international destinations.
-- **Nexus Fitness:** High-velocity coaching platform delivering 0.3s load speed and a +340% increase in member signups.
-- **Forgeline Training Centre:** Interactive 3D athletic hub boosting trial bookings by 3.2x.
-- **1NOW Mobility:** Direct car rental booking engine processing $3M+ volume across 300+ active hosts.
-- **Monique Njanja Advisory:** Bespoke mentorship portal generating a +280% lift in client enquiries.
-
-## Company Details & Verified Profiles
-
-- **Website:** https://7venfox.co.uk/
-- **Portfolio / Work:** https://7venfox.co.uk/index1.html
-- **Contact & Consultation:** https://7venfox.co.uk/contact.html
-- **Official Email:** seo@7venfox.co.uk | 7venfoxltd@gmail.com
-- **UK Phone:** +44 7453 418643
-- **Primary Address:** Nettles Terrace, Guildford, Surrey, GU1 4PA, United Kingdom
-- **Trustpilot:** https://www.trustpilot.com/review/7venfox.co.uk
-- **Crunchbase:** https://www.crunchbase.com/organization/7venfox
-- **Clutch:** https://clutch.co/profile/7venfox
-- **Sortlist:** https://www.sortlist.com/agency/7venfox
-- **Behance:** https://www.behance.net/7venfoxltd
-- **Medium Publications:** https://medium.com/@7venfox
-- **Privacy Policy:** https://7venfox.co.uk/privacy-policy.html
-- **Terms of Service:** https://7venfox.co.uk/terms-of-service.html
+- [Trustpilot Profile](https://www.trustpilot.com/review/7venfox.co.uk): Official verified Trustpilot business page.
+- [Crunchbase Organization](https://www.crunchbase.com/organization/7venfox): Official company profile and corporate fact registry.
+- [Sortlist Agency Profile](https://www.sortlist.com/agency/7venfox): Verified digital growth and SEO provider profile.
+- [Clutch Profile](https://clutch.co/profile/7venfox): Global B2B ratings and reviews entity.
+- [Behance Portfolio](https://www.behance.net/7venfoxltd): Creative UI/UX and web engineering showcase.
+- [Medium Publication](https://medium.com/@7venfox): Educational guides on UK trade web design and local search.
+- [Brownbook UK Directory](https://www.brownbook.net/business/56436209/7venfox): Verified UK business citation.
+- [Hotfrog UK Listing](https://www.hotfrog.co.uk/company/AaJmVXqwcF-gVRiktjKFGg/7venfox/guildford/web-design): Local UK trade directory presence.
