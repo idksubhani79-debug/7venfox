@@ -2258,14 +2258,12 @@
                         <h4 class="footer-heading">Stay Connected</h4>
                         <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 15px;">Get digital growth
                             tips straight to your inbox.</p>
-                        <form action="https://formsubmit.co/seo@7venfox.co.uk" method="POST" class="newsletter">
-                            <input type="hidden" name="_subject" value="New Newsletter Subscriber - 7venfox">
-                            <input type="hidden" name="_captcha" value="false">
-                            <input type="hidden" name="_next" value="https://7venfox.co.uk/?subscribed=true">
+                        <form id="newsletterForm" class="newsletter">
                             <div class="input-group">
-                                <input type="email" name="email" placeholder="Email Address" required>
-                                <button type="submit">→</button>
+                                <input type="email" id="newsletterEmail" name="email" placeholder="Email Address" required>
+                                <button type="submit" id="newsletterBtn">→</button>
                             </div>
+                            <p id="newsletterStatus" style="font-size: 0.85rem; margin-top: 8px; display: none;"></p>
                         </form>
                         <ul class="footer-links" style="margin-top: 20px;">
                             <li><a href="mailto:7venfoxltd@gmail.com">7venfoxltd@gmail.com</a></li>
@@ -2520,6 +2518,54 @@
                     faq.classList.toggle('active');
                 });
             });
+
+            /* ----------------------------------------------------
+               5. FOOTER NEWSLETTER AJAX HANDLER (WEB3FORMS)
+            ---------------------------------------------------- */
+            const newsletterForm = document.getElementById('newsletterForm');
+            const newsletterEmail = document.getElementById('newsletterEmail');
+            const newsletterBtn = document.getElementById('newsletterBtn');
+            const newsletterStatus = document.getElementById('newsletterStatus');
+
+            if (newsletterForm) {
+                newsletterForm.addEventListener('submit', async (e) => {
+                    e.preventDefault();
+                    const emailVal = newsletterEmail.value.trim();
+                    if (!emailVal) return;
+
+                    newsletterBtn.disabled = true;
+                    newsletterBtn.textContent = '...';
+                    newsletterStatus.style.display = 'block';
+                    newsletterStatus.style.color = '#94a3b8';
+                    newsletterStatus.textContent = 'Subscribing...';
+
+                    try {
+                        const res = await fetch('https://api.web3forms.com/submit', {
+                            method: 'POST',
+                            headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+                            body: JSON.stringify({
+                                access_key: 'a70fd6a3-6779-4778-97fe-c78a04bce826',
+                                email: emailVal,
+                                subject: 'New Newsletter Subscriber - 7venfox'
+                            })
+                        });
+                        const data = await res.json();
+                        if (res.status === 200 && data.success) {
+                            newsletterStatus.style.color = '#00e5ff';
+                            newsletterStatus.textContent = 'Subscribed! Growth tips are on the way.';
+                            newsletterForm.reset();
+                        } else {
+                            throw new Error(data.message || 'Submission failed');
+                        }
+                    } catch (err) {
+                        newsletterStatus.style.color = '#f87171';
+                        newsletterStatus.textContent = 'Could not submit right now. Email seo@7venfox.co.uk directly.';
+                    } finally {
+                        newsletterBtn.disabled = false;
+                        newsletterBtn.textContent = '→';
+                    }
+                });
+            }
 
         });
     </script>
