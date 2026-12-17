@@ -57,19 +57,42 @@
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "BreadcrumbList",
-      "itemListElement": [
+      "@graph": [
         {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Home",
-          "item": "https://7venfox.co.uk/"
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://7venfox.co.uk/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Contact",
+              "item": "https://7venfox.co.uk/contact.html"
+            }
+          ]
         },
         {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "Contact",
-          "item": "https://7venfox.co.uk/contact.html"
+          "@type": "ContactPage",
+          "name": "Book a Free 15 Min Strategy Call | 7venfox",
+          "url": "https://7venfox.co.uk/contact.html",
+          "mainEntity": {
+            "@type": "ProfessionalService",
+            "name": "7venfox",
+            "telephone": "+44 7453 418643",
+            "email": "7venfoxltd@gmail.com",
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "Nettles Terrace",
+              "addressLocality": "Guildford",
+              "addressRegion": "Surrey",
+              "postalCode": "GU1 4PA",
+              "addressCountry": "GB"
+            }
+          }
         }
       ]
     }
@@ -203,7 +226,7 @@
             <span class="white-word">LET'S TALK</span><span class="cyan-word">.</span>
           </h1>
           <p class="contact-desc">
-            Looking for small business SEO, Google Business Profile optimisation, or custom web design for tradesmen in the UK? Submit your brief below to book a free 15 minute strategy call.
+            Looking for small business SEO, Google Business Profile optimisation, or custom web design for tradesmen across Guildford, Surrey, and the UK? Submit your brief below to book a free 15 minute strategy call.
           </p>
         </header>
 

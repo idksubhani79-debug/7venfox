@@ -57,22 +57,32 @@
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-      {
-        "@type": "ListItem",
-        "position": 1,
-        "name": "Home",
-        "item": "https://7venfox.co.uk/"
-      },
-      {
-        "@type": "ListItem",
-        "position": 2,
-        "name": "Case Studies & Work",
-        "item": "https://7venfox.co.uk/index1.html"
-      }
-    ]
-  }
+      "@graph": [
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://7venfox.co.uk/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Case Studies & Work",
+              "item": "https://7venfox.co.uk/index1.html"
+            }
+          ]
+        },
+        {
+          "@type": "CollectionPage",
+          "name": "UK Trades & Small Business Website Case Studies",
+          "url": "https://7venfox.co.uk/index1.html",
+          "description": "Portfolio of high-speed website design, local SEO, and conversion systems built by 7venfox for trades, home services, and SMEs."
+        }
+      ]
+    }
   </script>
 
     <style>
@@ -299,7 +309,7 @@
                 <span class="project-card__category">// Pest Control</span>
               </div>
 
-              <p style="color: var(--text-muted); font-size: 0.88rem; line-height: 1.55; margin: 10px 0 14px;"> High-converting local service website for residential and commercial pest control, driving a +185% increase in quote inquiries. </p>
+              <p style="color: var(--text-muted); font-size: 0.88rem; line-height: 1.55; margin: 10px 0 14px;"> Mobile-first trade website and local SEO architecture for residential and commercial pest control, driving a +185% lift in quote enquiries. </p>
 
               <div class="project-tags-row">
                 <span class="tech-tag">React</span>
@@ -343,7 +353,7 @@
                 <span class="project-card__category">// Plumbing Services</span>
               </div>
 
-              <p style="color: var(--text-muted); font-size: 0.88rem; line-height: 1.55; margin: 10px 0 14px;"> 24/7 emergency plumbing web platform featuring instant repair dispatch, transparent pricing tiers, and automated booking. </p>
+              <p style="color: var(--text-muted); font-size: 0.88rem; line-height: 1.55; margin: 10px 0 14px;"> Custom plumbing website design featuring 24/7 emergency callout dispatch, clear service pricing, and fast mobile quote booking. </p>
 
               <div class="project-tags-row">
                 <span class="tech-tag">Next.js 14</span>
