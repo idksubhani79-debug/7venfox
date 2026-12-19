@@ -42,6 +42,7 @@
     <meta name="twitter:image" content="https://7venfox.co.uk/5.png" />
 
     <link rel="icon" type="image/jpeg" href="logo.jpeg" />
+    <link rel="apple-touch-icon" href="logo.jpeg" />
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Orbitron:wght@600;700;800;900&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet" />
@@ -114,6 +115,99 @@
             flex-direction: column;
         }
 
+        .header-nav-pill {
+            max-width: 760px;
+            padding: 14px 28px;
+            gap: 8px;
+            position: relative;
+        }
+
+        .nav-dropdown {
+            position: relative;
+            display: inline-flex;
+            align-items: center;
+        }
+
+        .nav-dropdown-toggle {
+            background: transparent;
+            border: none;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            white-space: nowrap;
+        }
+
+        .dropdown-caret {
+            font-size: 10px;
+            color: var(--cyan-glow);
+            transition: transform 0.3s ease;
+        }
+
+        .nav-dropdown:hover .dropdown-caret,
+        .nav-dropdown:focus-within .dropdown-caret {
+            transform: rotate(180deg);
+        }
+
+        .nav-dropdown-menu {
+            position: absolute;
+            top: calc(100% + 14px);
+            left: 50%;
+            transform: translateX(-50%) translateY(8px);
+            min-width: 240px;
+            background: linear-gradient(180deg, rgba(15, 23, 42, 0.96) 0%, rgba(5, 10, 20, 0.98) 100%);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid var(--border-pill);
+            border-radius: 16px;
+            padding: 10px;
+            box-shadow: 0 16px 40px rgba(0, 0, 0, 0.85), 0 0 25px rgba(0, 229, 255, 0.15);
+            opacity: 0;
+            visibility: hidden;
+            pointer-events: none;
+            transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+            z-index: 300;
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+        }
+
+        .nav-dropdown::after {
+            content: '';
+            position: absolute;
+            top: 100%;
+            left: 0;
+            width: 100%;
+            height: 16px;
+        }
+
+        .nav-dropdown:hover .nav-dropdown-menu,
+        .nav-dropdown:focus-within .nav-dropdown-menu {
+            opacity: 1;
+            visibility: visible;
+            pointer-events: auto;
+            transform: translateX(-50%) translateY(0);
+        }
+
+        .nav-dropdown-item {
+            font-family: var(--font-display);
+            font-size: 11.5px;
+            font-weight: 700;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            color: #ffffff;
+            padding: 11px 14px;
+            border-radius: 10px;
+            transition: var(--transition);
+            white-space: nowrap;
+        }
+
+        .nav-dropdown-item:hover {
+            color: var(--cyan-glow);
+            background: rgba(0, 229, 255, 0.1);
+            text-shadow: 0 0 10px rgba(0, 229, 255, 0.6);
+        }
+
         .container {
             max-width: 1200px;
             margin: 0 auto;
@@ -153,7 +247,7 @@
 
         .vertical-title {
             font-family: var(--font-display);
-            font-size: clamp(28px, 4.5vw, 56px);
+            font-size: clamp(28px, 4.5vw, 54px);
             font-weight: 900;
             line-height: 1.15;
             letter-spacing: 1.5px;
@@ -165,7 +259,7 @@
         .vertical-desc {
             font-size: clamp(15px, 1.8vw, 17px);
             color: #cbd5e1;
-            max-width: 720px;
+            max-width: 740px;
             margin: 0 auto 36px;
             line-height: 1.7;
         }
@@ -178,13 +272,20 @@
             margin-bottom: 50px;
         }
 
-        /* Proof Card Section */
+        .section-heading {
+            font-family: var(--font-display);
+            font-size: clamp(24px, 3.5vw, 36px);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: #ffffff;
+        }
+
         .case-study-banner {
             background: linear-gradient(180deg, rgba(30, 41, 59, 0.5) 0%, rgba(15, 23, 42, 0.7) 100%);
             border: 1px solid var(--border-glass);
             border-radius: 24px;
             padding: clamp(24px, 4vw, 44px);
-            margin: 40px auto 70px;
+            margin: 40px auto 80px;
             display: grid;
             grid-template-columns: 1fr 1fr;
             gap: 40px;
@@ -235,19 +336,25 @@
             margin-top: 4px;
         }
 
-        /* Feature Pillars Grid */
         .pillars-grid {
             display: grid;
             grid-template-columns: repeat(3, 1fr);
             gap: 25px;
-            margin-bottom: 70px;
+            margin-bottom: 80px;
+        }
+
+        .two-col-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 25px;
+            margin-bottom: 80px;
         }
 
         .pillar-card {
             background: linear-gradient(180deg, rgba(30, 41, 59, 0.45) 0%, rgba(15, 23, 42, 0.6) 100%);
             border: 1px solid var(--border-glass);
             border-radius: 20px;
-            padding: 32px 24px;
+            padding: 32px 26px;
             transition: var(--transition);
         }
 
@@ -265,18 +372,71 @@
 
         .pillar-card h3 {
             font-family: var(--font-display);
-            font-size: 1.2rem;
+            font-size: 1.15rem;
             margin-bottom: 12px;
             letter-spacing: 0.5px;
+            color: #ffffff;
         }
 
-        .pillar-card p {
+        .pillar-card p,
+        .pillar-card li {
             color: #cbd5e1;
             font-size: 14.5px;
-            line-height: 1.6;
+            line-height: 1.65;
         }
 
-        /* Mobile Sticky Bar */
+        .check-list {
+            list-style: none;
+            padding: 0;
+            margin: 16px 0 0;
+        }
+
+        .check-list li {
+            margin-bottom: 10px;
+            padding-left: 22px;
+            position: relative;
+        }
+
+        .check-list li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: var(--cyan-glow);
+            font-weight: 800;
+        }
+
+        .sub-service-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            justify-content: center;
+            margin-top: 24px;
+        }
+
+        .sub-tag {
+            background: rgba(15, 23, 42, 0.7);
+            border: 1px solid var(--border-glass);
+            border-radius: 9999px;
+            padding: 8px 18px;
+            font-size: 13px;
+            color: #e2e8f0;
+        }
+
+        .epic-footer .footer-verification-group {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 10px;
+            width: 100%;
+        }
+
+        .epic-footer .footer-verification-group .btn-primary {
+            max-width: 100%;
+            white-space: normal;
+            text-align: center;
+            line-height: 1.5;
+        }
+
         .mobile-sticky-bar {
             display: none;
             position: fixed;
@@ -306,14 +466,28 @@
         .sticky-call { background: rgba(0, 229, 255, 0.15); color: var(--cyan-glow); border: 1px solid rgba(0, 229, 255, 0.5); }
         .sticky-whatsapp { background: #25d366; color: #000; font-weight: 800; }
 
+        @media (max-width: 1080px) {
+            .header-nav-pill {
+                padding: 10px 20px;
+                max-width: 580px;
+            }
+        }
+
         @media (max-width: 900px) {
             .case-study-banner { grid-template-columns: 1fr; }
             .pillars-grid { grid-template-columns: 1fr; }
+            .two-col-grid { grid-template-columns: 1fr; }
         }
 
         @media (max-width: 768px) {
+            .vertical-hero { padding: 50px 0 40px; }
             .mobile-sticky-bar { display: flex; gap: 12px; }
             body { padding-bottom: 65px; }
+            .epic-footer .footer-verification-group { align-items: center; }
+            .epic-footer .footer-verification-group .btn-primary {
+                font-size: clamp(8px, 2.6vw, 10px) !important;
+                padding: 10px 12px !important;
+            }
         }
     </style>
 
@@ -361,7 +535,7 @@
             { "@type": "AdministrativeArea", "name": "Surrey" },
             { "@type": "Country", "name": "United Kingdom" }
           ],
-          "description": "Fast, conversion-focused plumber website design and local SEO services engineered for UK heating engineers, emergency plumbers, and drainage contractors."
+          "description": "Fast, conversion-focused plumber website design and local SEO services engineered for UK heating engineers, emergency plumbers, boiler installers, and drainage contractors."
         },
         {
           "@type": "FAQPage",
@@ -371,7 +545,7 @@
               "name": "How much does a plumbing website cost in the UK?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "A professional UK plumber website typically costs between £500 to £1,500 depending on features. At 7venfox, our plumbing websites are built mobile-first with click-to-call, instant emergency forms, and Google Business Profile optimisation without recurring directory fees."
+                "text": "A professional UK plumber website typically costs between £500 and £1,500 depending on pages, quote forms, and local SEO setup. At 7venfox, our plumbing websites are built as a one-time investment with click-to-call, instant emergency forms, and Google Business Profile optimisation without recurring directory fees."
               }
             },
             {
@@ -379,7 +553,7 @@
               "name": "How does local SEO help plumbers get more boiler and emergency jobs?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Local SEO for plumbers optimizes your Google Business Profile and website for high-intent queries like 'emergency plumber near me' or 'boiler repair in [Town]'. Ranking in the Google Maps Local 3-Pack captures calls from homeowners when urgent issues occur."
+                "text": "Local SEO for plumbers optimizes your Google Business Profile and service pages for high-intent local searches like emergency plumber near me, boiler installation, and CP12 landlord certificates. Ranking in the Google Maps Local 3-Pack captures direct calls from local homeowners."
               }
             },
             {
@@ -387,7 +561,15 @@
               "name": "Can I show Gas Safe badges and customer reviews on my plumbing website?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Yes, verified trust signals such as Gas Safe register badges, CIPHE accreditation, and live customer reviews are integrated prominently above the fold to build immediate trust with local homeowners."
+                "text": "Yes, verified trust signals such as Gas Safe Register badges, CIPHE accreditation, public liability insurance details, and customer reviews are placed prominently above the fold so homeowners trust your business before calling."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How long does it take to launch a new website for my plumbing company?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Most custom plumber websites are designed, built, speed-tested, and launched within 7 to 14 days once we receive your logo, service areas, Gas Safe details, and project photos."
               }
             }
           ]
@@ -404,20 +586,33 @@
 
     <div class="page-viewport">
         <!-- Site Header -->
-        <header class="site-header" style="width: 100%; padding: 24px 48px 0; display: flex; justify-content: space-between; align-items: center;">
+        <header class="site-header">
             <a href="/" class="brand-logo-wrap" title="7venfox Digital Growth Agency">
-                <div class="brand-logo" style="font-family: var(--font-display); font-size: 24px; font-weight: 900; letter-spacing: 2px;">
-                    <span style="color: #fff;">7VEN<span style="color: var(--cyan-glow);">&lt;/&gt;</span>FOX</span>
+                <div class="brand-logo">
+                    <span class="logo-text">7VEN<span class="logo-code-bracket">&lt;/&gt;</span>FOX</span>
                 </div>
             </a>
+
             <nav class="header-nav-pill">
-                <a href="/" class="nav-link">Home</a>
                 <a href="/#services" class="nav-link">Services</a>
+                <a href="/#process" class="nav-link">Process</a>
+                <div class="nav-dropdown">
+                    <button type="button" class="nav-link nav-dropdown-toggle" aria-expanded="false">
+                        Trades <span class="dropdown-caret">▾</span>
+                    </button>
+                    <div class="nav-dropdown-menu">
+                        <a href="plumber-website-design.html" class="nav-dropdown-item">Plumber Web Design</a>
+                        <a href="index1.html" class="nav-dropdown-item">Trade Case Studies</a>
+                    </div>
+                </div>
                 <a href="index1.html" class="nav-link">Work</a>
                 <a href="contact.html" class="nav-link">Contact</a>
             </nav>
+
             <div class="header-right">
-                <a href="contact.html" class="btn-primary" style="padding: 10px 22px; font-size: 11px;">Let's Talk ↗</a>
+                <a href="contact.html" class="btn-primary" style="padding: 10px 22px; font-size: 11px;">
+                    <span>Contact Us ↗</span>
+                </a>
             </div>
 
             <!-- Mobile Hamburger Button -->
@@ -432,16 +627,18 @@
         <div class="mobile-nav-drawer" id="mobileNavDrawer" aria-hidden="true">
             <div class="mobile-nav-content">
                 <div class="mobile-nav-brand">
-                    <span style="font-family: var(--font-display); font-size: 22px; font-weight: 900; letter-spacing: 2px; color: #fff;">7VEN<span style="color: var(--cyan-glow);">&lt;/&gt;</span>FOX</span>
+                    <span class="logo-text" style="font-family: var(--font-display); font-size: 22px; font-weight: 900; letter-spacing: 2px;">7VEN<span class="logo-code-bracket">&lt;/&gt;</span>FOX</span>
                 </div>
                 <nav class="mobile-nav-links">
                     <a href="/" class="mobile-nav-link">Home</a>
                     <a href="/#services" class="mobile-nav-link">Services</a>
+                    <a href="/#process" class="mobile-nav-link">Process</a>
+                    <a href="plumber-website-design.html" class="mobile-nav-link active">Plumber Web Design</a>
                     <a href="index1.html" class="mobile-nav-link">Work</a>
                     <a href="contact.html" class="mobile-nav-link">Contact</a>
                 </nav>
                 <div class="mobile-nav-cta">
-                    <a href="contact.html" class="btn-primary mobile-cta-btn">Let's Talk ↗</a>
+                    <a href="contact.html" class="btn-primary mobile-cta-btn">Contact Us ↗</a>
                 </div>
             </div>
         </div>
@@ -460,11 +657,11 @@
                 </h1>
 
                 <p class="vertical-desc">
-                    Turn high-intent emergency boiler searches, burst pipe calls, and bathroom renovation enquiries into exclusive booked jobs. Fast, mobile-first websites and Google Maps 3-pack rankings built for UK plumbing contractors.
+                    Turn urgent burst-pipe calls, boiler installation enquiries, and full bathroom refits into exclusive booked work. 7venfox builds 99/100 speed mobile websites and Google Maps 3-pack rankings for UK plumbers, heating engineers, and drainage specialists—without monthly lead marketplace commissions.
                 </p>
 
                 <div class="btn-row">
-                    <a href="contact.html" class="btn-primary">Book Free Plumber Strategy Call</a>
+                    <a href="contact.html" class="btn-primary">Book Free 15-Min Plumber Audit</a>
                     <a href="index1.html" class="btn-primary" style="background: transparent;">View Plumbing Proof</a>
                 </div>
             </section>
@@ -477,8 +674,8 @@
                 <div>
                     <span style="font-size: 11px; color: var(--cyan-bright); text-transform: uppercase; letter-spacing: 2px; font-weight: 700;">Live Plumber Case Study</span>
                     <h2 style="font-family: var(--font-display); font-size: 1.8rem; margin: 12px 0 16px; color: #fff;">Hydro Hero — Emergency Plumbing Platform</h2>
-                    <p style="color: #cbd5e1; font-size: 15px; line-height: 1.6;">
-                        Engineered for an on-demand plumbing service requiring 24/7 emergency dispatch, transparent pricing tiers, and rapid quote booking. Delivered with 1.7s mobile load velocity and zero framework bloat.
+                    <p style="color: #cbd5e1; font-size: 15px; line-height: 1.65;">
+                        Designed and engineered for a residential and commercial plumbing brand needing 24/7 emergency repair dispatch, clear service pricing tiers, and rapid mobile quote capture. Built with zero framework bloat to keep emergency callers from bouncing back to Google.
                     </p>
                     <div class="metric-highlight-grid">
                         <div class="metric-cell">
@@ -498,39 +695,119 @@
                 </div>
             </section>
 
-            <!-- 3 Core Pillars Section -->
-            <section style="margin-bottom: 70px;">
+            <!-- Web Design for Plumbers & Heating Engineers Section -->
+            <section style="margin-bottom: 80px;">
                 <div style="text-align: center; margin-bottom: 40px;">
-                    <h2 style="font-family: var(--font-display); font-size: clamp(24px, 3.5vw, 36px); text-transform: uppercase; letter-spacing: 1px;">
-                        Everything Your <span class="cyan-word">Plumbing Business</span> Needs Online
+                    <h2 class="section-heading">
+                        Custom Web Design For <span class="cyan-word">Plumbers &amp; Heating Engineers</span>
                     </h2>
-                    <p style="color: #94a3b8; font-size: 16px; margin-top: 10px;">Why standard agency templates fail UK plumbers, and what we engineer differently.</p>
+                    <p style="color: #94a3b8; font-size: 16px; max-width: 720px; margin: 12px auto 0;">
+                        Most generic agency templates bury your phone number and load slowly on 4G. Every plumbing website we build is engineered around how UK homeowners actually hire when water is leaking or a boiler fails.
+                    </p>
                 </div>
 
                 <div class="pillars-grid">
                     <div class="pillar-card">
                         <div class="pillar-icon">⚡</div>
-                        <h3>Sub-2.0s Emergency Speed</h3>
-                        <p>When a homeowner has a burst pipe, they won't wait 5 seconds for bloated scripts to load. We engineer 99/100 PageSpeed platforms so your phone number is tapped first.</p>
+                        <h3>Sub-2.0s Emergency Mobile Speed</h3>
+                        <p>Over half of mobile visitors leave if a page takes longer than 3 seconds. Our clean HTML/CSS builds score 95–99/100 on Google PageSpeed so your tap-to-call button appears instantaneously.</p>
                     </div>
 
                     <div class="pillar-card">
-                        <div class="pillar-icon">📍</div>
-                        <h3>Local SEO &amp; Maps 3-Pack</h3>
-                        <p>Targeted Google Business Profile and local citation engineering that ranks your plumbing business in the top 3 map results for high-intent towns in your service radius.</p>
+                        <div class="pillar-icon">📲</div>
+                        <h3>WhatsApp Photo-Quote Capture</h3>
+                        <p>Let homeowners send a quick photo of a leaking stopcock, radiator valve, or old boiler straight to your WhatsApp or inbox—cutting wasted site visits and pre-qualifying jobs before you drive out.</p>
                     </div>
 
                     <div class="pillar-card">
                         <div class="pillar-icon">🛡️</div>
-                        <h3>Gas Safe &amp; Trust Badging</h3>
-                        <p>Prominent above-the-fold placement of Gas Safe register, CIPHE accreditation, verified customer reviews, and transparent pricing that proves unshakeable credibility.</p>
+                        <h3>Gas Safe, CIPHE &amp; Review Trust</h3>
+                        <p>Prominent display of your Gas Safe Register number, CIPHE membership, £5M public liability insurance, and verified reviews right above the fold so local homeowners feel safe booking you.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Local SEO for Plumbers Section -->
+            <section style="margin-bottom: 80px;">
+                <div style="text-align: center; margin-bottom: 40px;">
+                    <h2 class="section-heading">
+                        Local SEO For Plumbers: <span class="cyan-word">Winning Google Maps</span>
+                    </h2>
+                    <p style="color: #94a3b8; font-size: 16px; max-width: 720px; margin: 12px auto 0;">
+                        A fast website needs local visibility to ring your phone. We pair your site with technical local SEO and Google Business Profile optimisation across your exact service postcodes.
+                    </p>
+                </div>
+
+                <div class="two-col-grid">
+                    <div class="pillar-card">
+                        <h3>Google Business Profile &amp; 3-Pack Optimisation</h3>
+                        <p>When someone searches "emergency plumber near me" or "boiler repair Guildford", the top three Google Map listings capture the majority of phone calls. We align your GBP categories, service areas, and local directory citations so Google trusts your location.</p>
+                        <ul class="check-list">
+                            <li>Exact primary &amp; secondary trade category setup</li>
+                            <li>Consistent UK Name, Address &amp; Phone (NAP) citations</li>
+                            <li>LocalBusiness &amp; Service Schema markup for towns &amp; postcodes</li>
+                        </ul>
+                    </div>
+
+                    <div class="pillar-card">
+                        <h3>High-Value Plumbing Service Targeting</h3>
+                        <p>Rather than chasing vague terms, we structure your site copy and headings around the profitable work you actually want on your weekly schedule across Surrey and the wider UK:</p>
+                        <div class="sub-service-tags" style="justify-content: flex-start; margin-top: 16px;">
+                            <span class="sub-tag">Boiler Installations</span>
+                            <span class="sub-tag">Emergency Burst Pipes</span>
+                            <span class="sub-tag">CP12 Landlord Certificates</span>
+                            <span class="sub-tag">Central Heating &amp; Power Flushing</span>
+                            <span class="sub-tag">Bathroom Refits</span>
+                            <span class="sub-tag">Unvented Cylinders</span>
+                            <span class="sub-tag">Blocked Drains &amp; Leaks</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Packages & Comparison Section -->
+            <section style="margin-bottom: 80px;">
+                <div style="text-align: center; margin-bottom: 40px;">
+                    <h2 class="section-heading">
+                        Built For <span class="cyan-word">Emergency Calls</span> &amp; High-Ticket Boilers
+                    </h2>
+                    <p style="color: #94a3b8; font-size: 16px; max-width: 700px; margin: 12px auto 0;">
+                        Transparent one-time website investment tiers designed for sole-trader plumbers and growing heating companies.
+                    </p>
+                </div>
+
+                <div class="two-col-grid">
+                    <div class="pillar-card">
+                        <span style="font-size: 11px; color: var(--cyan-bright); text-transform: uppercase; letter-spacing: 2px; font-weight: 700;">Starter Trade Package</span>
+                        <h3 style="font-size: 1.6rem; margin-top: 8px; color: var(--cyan-glow);">£500 – £1,000</h3>
+                        <p>Ideal for sole-trader plumbers and newly Gas Safe registered engineers who need credibility fast without renting leads.</p>
+                        <ul class="check-list">
+                            <li>Mobile-first custom plumbing website (95+ PageSpeed)</li>
+                            <li>Sticky Tap-to-Call &amp; WhatsApp photo-quote bar</li>
+                            <li>Gas Safe, insurance &amp; review trust integration</li>
+                            <li>On-page local SEO setup &amp; technical schema</li>
+                            <li>Launched within 7–10 days</li>
+                        </ul>
+                    </div>
+
+                    <div class="pillar-card" style="border-color: rgba(0, 229, 255, 0.4);">
+                        <span style="font-size: 11px; color: var(--cyan-bright); text-transform: uppercase; letter-spacing: 2px; font-weight: 700;">Growth &amp; Local SEO Engine</span>
+                        <h3 style="font-size: 1.6rem; margin-top: 8px; color: var(--cyan-glow);">£1,000 – £1,500+</h3>
+                        <p>Engineered for established plumbing &amp; heating firms targeting multiple towns, boiler installs, and top Google Maps rankings.</p>
+                        <ul class="check-list">
+                            <li>Dedicated service pages (Boilers, Heating, Bathrooms, Emergency)</li>
+                            <li>Google Business Profile &amp; UK local citation synchronisation</li>
+                            <li>Missed-call lead recovery &amp; quote form routing</li>
+                            <li>Google Analytics 4 &amp; call/form conversion tracking</li>
+                            <li>Full ownership — zero monthly agency lock-in</li>
+                        </ul>
                     </div>
                 </div>
             </section>
 
             <!-- Comparison Table: Checkatrade vs Own Website -->
             <section style="background: rgba(15, 23, 42, 0.45); border: 1px solid var(--border-glass); border-radius: 20px; padding: 40px 30px; margin-bottom: 80px;">
-                <h2 style="font-family: var(--font-display); font-size: 1.6rem; text-align: center; margin-bottom: 30px; text-transform: uppercase;">
+                <h2 style="font-family: var(--font-display); font-size: 1.6rem; text-align: center; margin-bottom: 30px; text-transform: uppercase; color: #fff;">
                     Directory Marketplaces vs. <span class="cyan-word">Owning Your Asset</span>
                 </h2>
                 <div style="overflow-x: auto;">
@@ -545,11 +822,11 @@
                         <tbody style="color: #cbd5e1;">
                             <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.08);">
                                 <td style="padding: 14px; font-weight: 600; color: #fff;">Lead Ownership</td>
-                                <td style="padding: 14px; color: #f87171;">Shared with 3–4 local competitors</td>
+                                <td style="padding: 14px; color: #f87171;">Shared with 3–4 local plumbers</td>
                                 <td style="padding: 14px; color: var(--cyan-glow); font-weight: 700;">100% Exclusive to your business</td>
                             </tr>
                             <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.08);">
-                                <td style="padding: 14px; font-weight: 600; color: #fff;">Cost Structure</td>
+                                <td style="padding: 14px; font-weight: 600; color: #fff;">Annual Cost</td>
                                 <td style="padding: 14px;">£600 – £2,000+ every single year</td>
                                 <td style="padding: 14px;">One-time build (£500 – £1,500), no lead fees</td>
                             </tr>
@@ -564,45 +841,113 @@
             </section>
 
             <!-- Plumber AEO FAQ Section -->
-            <section style="max-width: 800px; margin: 0 auto 90px;">
-                <h2 style="font-family: var(--font-display); font-size: 1.8rem; text-align: center; margin-bottom: 35px; text-transform: uppercase;">
+            <section style="max-width: 820px; margin: 0 auto 80px;">
+                <h2 style="font-family: var(--font-display); font-size: 1.8rem; text-align: center; margin-bottom: 35px; text-transform: uppercase; color: #fff;">
                     Plumber Web Design <span class="cyan-word">FAQs</span>
                 </h2>
 
-                <div class="faq-item" style="background: rgba(15, 23, 42, 0.4); border: 1px solid var(--border-glass); border-radius: 12px; margin-bottom: 16px; padding: 20px 24px;">
-                    <div style="font-family: var(--font-display); font-weight: 600; color: #fff; font-size: 1rem; margin-bottom: 8px;">
+                <div class="faq-item" style="background: rgba(15, 23, 42, 0.4); border: 1px solid var(--border-glass); border-radius: 12px; margin-bottom: 16px; padding: 22px 26px;">
+                    <h3 style="font-family: var(--font-display); font-weight: 600; color: #fff; font-size: 1rem; margin-bottom: 8px;">
                         How much does a plumbing website cost in the UK?
-                    </div>
-                    <div style="color: #cbd5e1; font-size: 14.5px; line-height: 1.6;">
-                        A professional UK plumber website typically costs between £500 to £1,500 depending on features. At 7venfox, our plumbing websites are built mobile-first with click-to-call, instant emergency forms, and Google Business Profile optimisation without recurring directory fees.
-                    </div>
+                    </h3>
+                    <p style="color: #cbd5e1; font-size: 14.5px; line-height: 1.65;">
+                        A professional UK plumber website typically costs between £500 and £1,500 depending on pages, quote forms, and local SEO setup. At 7venfox, our plumbing websites are built as a one-time investment with click-to-call, instant emergency forms, and Google Business Profile optimisation without recurring directory fees.
+                    </p>
                 </div>
 
-                <div class="faq-item" style="background: rgba(15, 23, 42, 0.4); border: 1px solid var(--border-glass); border-radius: 12px; margin-bottom: 16px; padding: 20px 24px;">
-                    <div style="font-family: var(--font-display); font-weight: 600; color: #fff; font-size: 1rem; margin-bottom: 8px;">
+                <div class="faq-item" style="background: rgba(15, 23, 42, 0.4); border: 1px solid var(--border-glass); border-radius: 12px; margin-bottom: 16px; padding: 22px 26px;">
+                    <h3 style="font-family: var(--font-display); font-weight: 600; color: #fff; font-size: 1rem; margin-bottom: 8px;">
                         How does local SEO help plumbers get more boiler and emergency jobs?
-                    </div>
-                    <div style="color: #cbd5e1; font-size: 14.5px; line-height: 1.6;">
-                        Local SEO for plumbers optimizes your Google Business Profile and website for high-intent queries like 'emergency plumber near me' or 'boiler repair in [Town]'. Ranking in the Google Maps Local 3-Pack captures calls from homeowners when urgent issues occur.
-                    </div>
+                    </h3>
+                    <p style="color: #cbd5e1; font-size: 14.5px; line-height: 1.65;">
+                        Local SEO for plumbers optimizes your Google Business Profile and service pages for high-intent local searches like emergency plumber near me, boiler installation, and CP12 landlord certificates. Ranking in the Google Maps Local 3-Pack captures direct calls from local homeowners.
+                    </p>
                 </div>
 
-                <div class="faq-item" style="background: rgba(15, 23, 42, 0.4); border: 1px solid var(--border-glass); border-radius: 12px; margin-bottom: 16px; padding: 20px 24px;">
-                    <div style="font-family: var(--font-display); font-weight: 600; color: #fff; font-size: 1rem; margin-bottom: 8px;">
+                <div class="faq-item" style="background: rgba(15, 23, 42, 0.4); border: 1px solid var(--border-glass); border-radius: 12px; margin-bottom: 16px; padding: 22px 26px;">
+                    <h3 style="font-family: var(--font-display); font-weight: 600; color: #fff; font-size: 1rem; margin-bottom: 8px;">
                         Can I show Gas Safe badges and customer reviews on my plumbing website?
-                    </div>
-                    <div style="color: #cbd5e1; font-size: 14.5px; line-height: 1.6;">
-                        Yes, verified trust signals such as Gas Safe register badges, CIPHE accreditation, and live customer reviews are integrated prominently above the fold to build immediate trust with local homeowners.
-                    </div>
+                    </h3>
+                    <p style="color: #cbd5e1; font-size: 14.5px; line-height: 1.65;">
+                        Yes, verified trust signals such as Gas Safe Register badges, CIPHE accreditation, public liability insurance details, and customer reviews are placed prominently above the fold so homeowners trust your business before calling.
+                    </p>
+                </div>
+
+                <div class="faq-item" style="background: rgba(15, 23, 42, 0.4); border: 1px solid var(--border-glass); border-radius: 12px; margin-bottom: 16px; padding: 22px 26px;">
+                    <h3 style="font-family: var(--font-display); font-weight: 600; color: #fff; font-size: 1rem; margin-bottom: 8px;">
+                        How long does it take to launch a new website for my plumbing company?
+                    </h3>
+                    <p style="color: #cbd5e1; font-size: 14.5px; line-height: 1.65;">
+                        Most custom plumber websites are designed, built, speed-tested, and launched within 7 to 14 days once we receive your logo, service areas, Gas Safe details, and project photos.
+                    </p>
+                </div>
+            </section>
+
+            <!-- Bottom Conversion Banner -->
+            <section class="portfolio-cta-banner" style="margin-bottom: 80px;">
+                <div class="cta-left">
+                    <h2>Ready For More <span class="cyan-word">Local Plumbing Calls?</span></h2>
+                    <p>Book a free 15-minute strategy call. We will review your current website or Google Maps listing and show you exactly where enquiries are leaking.</p>
+                </div>
+                <div>
+                    <a href="contact.html" class="btn-primary" style="padding: 16px 36px; font-size: 12.5px;">
+                        <span>Book Free Audit</span>
+                        <span style="font-size: 15px; color: var(--cyan-glow);">↗</span>
+                    </a>
                 </div>
             </section>
         </main>
 
-        <!-- Footer -->
+        <!-- Full NAP Footer -->
         <footer class="epic-footer">
             <div class="container">
-                <div class="footer-bottom" style="border-top: 1px solid var(--border-glass); padding-top: 30px; display: flex; justify-content: space-between; align-items: center; color: #94a3b8; font-size: 0.9rem;">
-                    <div>&copy; 2026 7venfox Digital Growth Agency. All rights reserved. | Guildford, Surrey, GU1 4PA</div>
+                <div class="footer-grid">
+                    <div class="footer-brand">
+                        <h3>7VEN<span class="cyan-word">&lt;/&gt;</span>FOX</h3>
+                        <p>We engineer digital systems that expand discoverability, scale trust, and multiply your conversions.</p>
+                        <div class="footer-verification-group">
+                            <a href="contact.html" class="btn-primary" style="padding: 10px 24px; font-size: 11px;">Contact Us</a>
+                            <a href="https://clutch.co/profile/7venfox" class="btn-primary" style="padding: 10px 24px; font-size: 11px;" target="_blank" rel="noopener noreferrer">Verified on <strong>Clutch</strong></a>
+                            <a href="https://www.goodfirms.co/company/7venfox" class="btn-primary" style="padding: 10px 24px; font-size: 11px;" target="_blank" rel="noopener noreferrer">Verified on <strong>GoodFirms</strong></a>
+                            <a href="https://techbehemoths.com/company/7venfox" class="btn-primary" style="padding: 10px 24px; font-size: 11px;" target="_blank" rel="noopener noreferrer">Verified on <strong>TechBehemoths</strong></a>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h4 class="footer-heading">Company</h4>
+                        <ul class="footer-links">
+                            <li><a href="/">Home</a></li>
+                            <li><a href="/#services">Our Services</a></li>
+                            <li><a href="index1.html">Case Studies &amp; Work</a></li>
+                            <li><a href="contact.html">Contact Us</a></li>
+                        </ul>
+                    </div>
+
+                    <div>
+                        <h4 class="footer-heading">Services</h4>
+                        <ul class="footer-links">
+                            <li><a href="plumber-website-design.html" style="color: var(--cyan-glow);">Plumber Web Design</a></li>
+                            <li><a href="index1.html">Website Design</a></li>
+                            <li><a href="/#services">Local SEO Strategy</a></li>
+                            <li><a href="/#services">Digital Branding</a></li>
+                            <li><a href="/#services">AI Voice Chat</a></li>
+                            <li><a href="/#services">AI Automation</a></li>
+                        </ul>
+                    </div>
+
+                    <div>
+                        <h4 class="footer-heading">Stay Connected</h4>
+                        <ul class="footer-links">
+                            <li><a href="mailto:seo@7venfox.co.uk">seo@7venfox.co.uk</a></li>
+                            <li><a href="tel:+447453418643">+44 7453 418643</a></li>
+                            <li><a href="tel:+441252450823">+44 1252 450823</a></li>
+                            <li style="color: var(--text-muted); font-size: 0.9rem; line-height: 1.5;">Nettles Terrace, Guildford, Surrey, GU1 4PA, United Kingdom</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="footer-bottom">
+                    <div>&copy; 2026 7venfox Digital Growth Agency. All rights reserved.</div>
                     <div style="display: flex; gap: 24px;">
                         <a href="privacy-policy.html">Privacy Policy</a>
                         <a href="terms-of-service.html">Terms of Service</a>
