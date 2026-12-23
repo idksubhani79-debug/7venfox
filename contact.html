@@ -137,41 +137,7 @@
                 padding: 10px 12px !important;
             }
         }
-        /* CLS Prevention: Reserve Webfont Swap Height */
-        .contact-header {
-            min-height: 350px;
-        }
-
-        .contact-badge {
-            white-space: nowrap;
-            font-size: clamp(8.5px, 2.4vw, 11px);
-        }
-
-        .contact-title {
-            font-size: clamp(23px, 5.2vw, 52px);
-            line-height: 1.15;
-        }
-
-        .contact-title .cyan-word,
-        .contact-title .white-word {
-            white-space: nowrap;
-        }
-
-        .form-header-bar {
-            min-height: 56px;
-        }
-
-        @media (max-width: 768px) {
-            .contact-header {
-                min-height: 410px;
-            }
-            .contact-title {
-                font-size: clamp(22px, 6.1vw, 38px);
-            }
-            .form-header-title {
-                font-size: clamp(14px, 4vw, 18px);
-            }
-        }
+        
     </style>
 
 </head>
@@ -197,6 +163,16 @@
       <nav class="header-nav-pill">
         <a href="/#services" class="nav-link">Services</a>
         <a href="/#process" class="nav-link">Process</a>
+        <div class="nav-dropdown">
+          <button type="button" class="nav-link nav-dropdown-toggle" aria-expanded="false">
+            Trades <span class="dropdown-caret">▾</span>
+          </button>
+          <div class="nav-dropdown-menu">
+            <a href="plumber-website-design.html" class="nav-dropdown-item">Plumber Web Design</a>
+            <a href="electrician-website-design.html" class="nav-dropdown-item">Electrician Web Design</a>
+            <a href="index1.html" class="nav-dropdown-item">Trade Case Studies</a>
+          </div>
+        </div>
         <a href="index1.html" class="nav-link">Work</a>
         <a href="contact.html" class="nav-link active">Contact</a>
       </nav>
@@ -227,6 +203,8 @@
         <nav class="mobile-nav-links">
           <a href="/#services" class="mobile-nav-link">Services</a>
           <a href="/#process" class="mobile-nav-link">Process</a>
+          <a href="plumber-website-design.html" class="mobile-nav-link">Plumber Web Design</a>
+          <a href="electrician-website-design.html" class="mobile-nav-link">Electrician Web Design</a>
           <a href="index1.html" class="mobile-nav-link">Work</a>
           <a href="contact.html" class="mobile-nav-link active">Contact</a>
         </nav>
@@ -660,6 +638,7 @@
             <h4 class="footer-heading">Services</h4>
             <ul class="footer-links">
               <li><a href="plumber-website-design.html" style="color: var(--cyan-glow);">Plumber Web Design</a></li>
+              <li><a href="electrician-website-design.html" style="color: var(--cyan-glow);">Electrician Web Design</a></li>
               <li><a href="index1.html">Website Design</a></li>
               <li><a href="index1.html">Web Development</a></li>
               <li><a href="/#services">SEO Strategy</a></li>
