@@ -38,3 +38,7 @@
 - [Approved Business UK](https://www.approvedbusiness.co.uk/companies/7venfox): Registered UK B2B directory profile in Guildford, Surrey.
 - [MisterWhat UK](https://www.misterwhat.co.uk/company/2987008-7venfox-guildford): Local Guildford web design and development citation.
 - [Substack Newsletter](https://7venfox.substack.com): Practical UK trades lead-generation and SEO articles.
+- [GitHub Organization](https://github.com/7venfox): Official open-source and technical engineering repository hub.
+- [Bark UK Profile](https://www.bark.com/en/gb/company/7venfox/4XG2Kg/): Verified UK web design and development provider listing.
+- [Dev.to Technical Articles](https://dev.to/7venfoxuk): Engineering breakdowns on mobile speed, Core Web Vitals, and agentic discovery.
+- [Dribbble Portfolio](https://dribbble.com/7venfox): UI/UX and conversion design showcase.

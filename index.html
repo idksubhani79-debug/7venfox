@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 
 <head>
     <!-- Google tag (gtag.js) -->
@@ -60,7 +60,7 @@
 
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Orbitron:wght@600;700;800;900&family=Space+Grotesk:wght@500;700&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Orbitron:wght@600;700;800;900&display=swap"
         rel="stylesheet" />
 
     <style>
@@ -1732,9 +1732,12 @@
         {
             "@context": "https://schema.org",
             "@type": "ProfessionalService",
+            "@id": "https://7venfox.co.uk/#organization",
             "name": "7venfox",
             "url": "https://7venfox.co.uk/",
             "logo": "https://7venfox.co.uk/logo.jpeg",
+            "image": "https://7venfox.co.uk/logo.jpeg",
+            "priceRange": "££",
             "sameAs": [
                 "https://www.linkedin.com/company/7venfox",
                 "https://www.x.com/7venfox",
@@ -1752,9 +1755,13 @@
                 "https://7venfox.substack.com",
                 "https://www.designrush.com/agency/profile/7venfox",
                 "https://www.approvedbusiness.co.uk/companies/7venfox",
-                "https://www.misterwhat.co.uk/company/2987008-7venfox-guildford"
+                "https://www.misterwhat.co.uk/company/2987008-7venfox-guildford",
+                "https://github.com/7venfox",
+                "https://www.bark.com/en/gb/company/7venfox/4XG2Kg/",
+                "https://dev.to/7venfoxuk",
+                "https://dribbble.com/7venfox"
             ],
-            "description": "7venfox is a UK digital marketing agency specialising in web design for tradesmen, small business website development, local SEO services, and Google Business Profile optimisation across the United Kingdom.",
+            "description": "7venfox is a Guildford-based UK web design and local SEO agency building fast mobile-first websites for tradesmen and small businesses across the United Kingdom.",
             "address": {
                 "@type": "PostalAddress",
                 "streetAddress": "Nettles Terrace",
@@ -1763,7 +1770,12 @@
                 "postalCode": "GU1 4PA",
                 "addressCountry": "GB"
             },
-            "email": "7venfoxltd@gmail.com",
+            "geo": {
+                "@type": "GeoCoordinates",
+                "latitude": 51.2379,
+                "longitude": -0.5705
+            },
+            "email": "seo@7venfox.co.uk",
             "areaServed": [
                 {
                     "@type": "City",
@@ -1778,7 +1790,31 @@
                     "name": "United Kingdom"
                 }
             ],
-            "telephone": "+44 7453 418643"
+            "telephone": "+44 7453 418643",
+            "hasOfferCatalog": {
+                "@type": "OfferCatalog",
+                "name": "Web Design and Local SEO for UK Tradesmen",
+                "itemListElement": [
+                    {
+                        "@type": "Offer",
+                        "itemOffered": {
+                            "@type": "Service",
+                            "name": "Plumber Website Design UK",
+                            "url": "https://7venfox.co.uk/plumber-website-design.html",
+                            "provider": { "@id": "https://7venfox.co.uk/#organization" }
+                        }
+                    },
+                    {
+                        "@type": "Offer",
+                        "itemOffered": {
+                            "@type": "Service",
+                            "name": "Electrician Website Design UK",
+                            "url": "https://7venfox.co.uk/electrician-website-design.html",
+                            "provider": { "@id": "https://7venfox.co.uk/#organization" }
+                        }
+                    }
+                ]
+            }
         }
     </script>
     <script type="application/ld+json">
@@ -1933,12 +1969,13 @@
         <!-- ============================================================
            HERO SECTION
         ============================================================ -->
-        <main class="hero-main-content">
+        <main>
+        <div class="hero-main-content">
             <section class="hero-text-column">
                 <h1 class="hero-headline">
-                    <span class="hero-line"><span class="cyan-word">WEBSITES &amp; SEO</span></span><br>
-                    <span class="hero-line"><span class="white-word">FOR UK</span> <span class="cyan-word">TRADESMEN</span></span><br>
-                    <span class="hero-line"><span class="white-word">BUILT FOR LEADS</span></span>
+                    <span class="hero-line"><span class="cyan-word">Websites &amp; SEO</span></span><br>
+                    <span class="hero-line"><span class="white-word">for UK</span> <span class="cyan-word">Tradesmen</span></span><br>
+                    <span class="hero-line"><span class="white-word">Built for Leads</span></span>
                 </h1>
 
                 <p class="hero-paragraph">
@@ -1962,7 +1999,7 @@
                         alt="7venfox UK web design and local SEO growth framework for tradesmen and small businesses" width="290" height="380" class="card-img-fit" decoding="async" />
                 </div>
             </section>
-        </main>
+        </div>
 
         <!-- ============================================================
            SERVICES SECTION
@@ -2224,36 +2261,66 @@
         </section>
 
         <!-- ============================================================
-           TESTIMONIALS
+           PROVEN CLIENT OUTCOMES & UK ENTITY PROOF
         ============================================================ -->
         <section class="container section-spacing">
             <div class="section-header text-center">
-                <h2>What Our <span class="cyan-word">Partners</span> Say</h2>
+                <h2>Proven <span class="cyan-word">Client</span> Outcomes</h2>
+                <p>Measurable speed and enquiry benchmarks from our live client builds—backed by transparent UK operations.</p>
             </div>
 
             <div class="test-grid">
-                <div class="glass-card">
-                    <div class="stars">★★★★★</div>
-                    <p>"They rebuilt our site and pipeline in 7 weeks. Inbound lead quality doubled within a single
-                        quarter."</p>
-                    <div class="author">Maya Chen <br><span>CMO, Helix Capital</span></div>
+                <div class="glass-card" style="display: flex; flex-direction: column; justify-content: space-between;">
+                    <div>
+                        <span class="service-label">● Home &amp; Emergency Services</span>
+                        <div class="cyan-word" style="font-family: var(--font-display); font-size: 2.3rem; font-weight: 900; margin: 6px 0 12px; letter-spacing: 1px;">5,000+</div>
+                        <h3 style="font-size: 1.1rem; margin-bottom: 12px; color: #fff;">Hydro Hero Plumbing</h3>
+                        <p style="margin-bottom: 18px;">Rebuilt the emergency plumbing storefront for fast mobile loading, clear call-out tiers, and instant 24/7 quote booking.</p>
+                    </div>
+                    <div>
+                        <div class="service-tags" style="margin-bottom: 18px;">
+                            <span class="tag">24/7 Dispatch</span>
+                            <span class="tag">1.7s Mobile LCP</span>
+                        </div>
+                        <div class="author" style="margin-top: 0;"><a href="plumber-website-design.html" style="color: var(--cyan-glow);">View Plumbing Approach ↗</a></div>
+                    </div>
                 </div>
 
-                <div class="glass-card">
-                    <div class="stars">★★★★★</div>
-                    <p>"A rare team that truly gets both brand aesthetics and hardcore engineering. The ROI speaks for
-                        itself."</p>
-                    <div class="author">Daniel Rivera <br><span>Founder, Northwave</span></div>
+                <div class="glass-card" style="display: flex; flex-direction: column; justify-content: space-between;">
+                    <div>
+                        <span class="service-label">● Local Service Portal</span>
+                        <div class="cyan-word" style="font-family: var(--font-display); font-size: 2.3rem; font-weight: 900; margin: 6px 0 12px; letter-spacing: 1px;">+185%</div>
+                        <h3 style="font-size: 1.1rem; margin-bottom: 12px; color: #fff;">SafeShield Pest Control</h3>
+                        <p style="margin-bottom: 18px;">Structured residential and commercial treatment pages with clear quote capture, lifting customer enquiries and trust.</p>
+                    </div>
+                    <div>
+                        <div class="service-tags" style="margin-bottom: 18px;">
+                            <span class="tag">99.4% Satisfaction</span>
+                            <span class="tag">Quote Funnel</span>
+                        </div>
+                        <div class="author" style="margin-top: 0;"><a href="index1.html" style="color: var(--cyan-glow);">View Case Studies ↗</a></div>
+                    </div>
                 </div>
 
-                <div class="glass-card">
-                    <div class="stars">★★★★★</div>
-                    <p>"Sharp strategy, beautiful execution, and a partner mindset. Exactly what we needed to scale."
-                    </p>
-                    <div class="author">Priya Shah <br><span>Head of Growth, Lumen</span></div>
+                <div class="glass-card" style="display: flex; flex-direction: column; justify-content: space-between;">
+                    <div>
+                        <span class="service-label">● Guildford UK Engineering</span>
+                        <div class="cyan-word" style="font-family: var(--font-display); font-size: 2.3rem; font-weight: 900; margin: 6px 0 12px; letter-spacing: 1px;">99/100</div>
+                        <h3 style="font-size: 1.1rem; margin-bottom: 12px; color: #fff;">Transparent UK Standards</h3>
+                        <p style="margin-bottom: 18px;">Founded in 2025 at Nettles Terrace, Guildford (GU1 4PA). Clean-coded sites for UK tradesmen with zero tie-in contracts.</p>
+                    </div>
+                    <div>
+                        <div class="service-tags" style="margin-bottom: 18px;">
+                            <span class="tag">3/3 Agentic SEO</span>
+                            <span class="tag">No Lock-In</span>
+                        </div>
+                        <div class="author" style="margin-top: 0;"><a href="https://www.trustpilot.com/review/7venfox.co.uk" target="_blank" rel="noopener noreferrer" style="color: var(--cyan-glow);">7venfox on Trustpilot ↗</a></div>
+                    </div>
                 </div>
             </div>
         </section>
+
+        </main>
 
         <!-- ============================================================
            EPIC FOOTER & SOCIAL DOCK
@@ -2368,6 +2435,7 @@
                             <p id="newsletterStatus" style="font-size: 0.85rem; margin-top: 8px; display: none;"></p>
                         </form>
                         <ul class="footer-links" style="margin-top: 20px;">
+                            <li><a href="mailto:seo@7venfox.co.uk">seo@7venfox.co.uk</a></li>
                             <li><a href="mailto:7venfoxltd@gmail.com">7venfoxltd@gmail.com</a></li>
                             <li><a href="tel:+447453418643">+44 7453 418643</a></li>
                             <li><a href="tel:+441252450823">+44 1252 450823</a></li>
