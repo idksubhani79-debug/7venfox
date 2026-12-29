@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 
 <head>
   <!-- Google tag (gtag.js) -->
@@ -61,26 +61,107 @@
       "@graph": [
         {
           "@type": "BreadcrumbList",
+          "@id": "https://7venfox.co.uk/index1.html#breadcrumb",
           "itemListElement": [
-            {
-              "@type": "ListItem",
-              "position": 1,
-              "name": "Home",
-              "item": "https://7venfox.co.uk/"
-            },
-            {
-              "@type": "ListItem",
-              "position": 2,
-              "name": "Case Studies & Work",
-              "item": "https://7venfox.co.uk/index1.html"
-            }
+            { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://7venfox.co.uk/" },
+            { "@type": "ListItem", "position": 2, "name": "Case Studies & Work", "item": "https://7venfox.co.uk/index1.html" }
           ]
         },
         {
           "@type": "CollectionPage",
-          "name": "UK Trades & Small Business Website Case Studies",
+          "@id": "https://7venfox.co.uk/index1.html#webpage",
           "url": "https://7venfox.co.uk/index1.html",
-          "description": "Portfolio of high-speed website design, local SEO, and conversion systems built by 7venfox for trades, home services, and SMEs."
+          "name": "UK Trades & Small Business Website Case Studies",
+          "description": "Portfolio of high-speed website design, local SEO, and conversion systems built by 7venfox for trades, home services, and SMEs.",
+          "inLanguage": "en-GB",
+          "dateModified": "2026-12-29",
+          "publisher": { "@id": "https://7venfox.co.uk/#organization" },
+          "mainEntity": { "@id": "https://7venfox.co.uk/index1.html#case-studies" }
+        },
+        {
+          "@type": "ItemList",
+          "@id": "https://7venfox.co.uk/index1.html#case-studies",
+          "name": "UK website design and local SEO case studies",
+          "numberOfItems": 7,
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "item": {
+                "@type": "CreativeWork",
+                "name": "Skyvora Travel & Tours Booking Platform",
+                "description": "End-to-end travel and tour booking website engineered with custom itineraries, verified reviews, and a +310% booking lift.",
+                "image": "https://7venfox.co.uk/1.png",
+                "creator": { "@id": "https://7venfox.co.uk/#organization" }
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "item": {
+                "@type": "CreativeWork",
+                "name": "SafeShield Pest Control — Mobile-First Trade Website",
+                "description": "Mobile-first trade website and local SEO architecture for residential and commercial pest control, driving a +185% lift in quote enquiries.",
+                "image": "https://7venfox.co.uk/2.png",
+                "creator": { "@id": "https://7venfox.co.uk/#organization" }
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "item": {
+                "@type": "CreativeWork",
+                "name": "Hydro Hero Plumbing — Emergency Plumbing Website",
+                "description": "Custom plumbing website design featuring 24/7 emergency callout dispatch, clear service pricing, and fast mobile quote booking.",
+                "image": "https://7venfox.co.uk/5.png",
+                "creator": { "@id": "https://7venfox.co.uk/#organization" }
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 4,
+              "item": {
+                "@type": "CreativeWork",
+                "name": "Nexus Fitness — Coaching Website",
+                "description": "Performance-driven fitness coaching website designed for member conversions, delivering 0.3s load speed and +340% signups.",
+                "image": "https://7venfox.co.uk/6.png",
+                "creator": { "@id": "https://7venfox.co.uk/#organization" }
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 5,
+              "item": {
+                "@type": "CreativeWork",
+                "name": "Forgeline Training Centre — Strength & Conditioning Hub",
+                "description": "Interactive 3D strength and conditioning hub built with a structured transformation framework, boosting trial bookings by 3.2x.",
+                "image": "https://7venfox.co.uk/8.png",
+                "creator": { "@id": "https://7venfox.co.uk/#organization" }
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 6,
+              "item": {
+                "@type": "CreativeWork",
+                "name": "1NOW — Car Rental & Fleet Booking Engine",
+                "description": "Direct car rental and fleet booking engine with instant ROI calculators and zero-commission reservation workflows.",
+                "image": "https://7venfox.co.uk/portfolio.jpeg",
+                "creator": { "@id": "https://7venfox.co.uk/#organization" }
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 7,
+              "item": {
+                "@type": "CreativeWork",
+                "name": "Monique Njanja — Mentorship & Wealth Advisory Portal",
+                "description": "Bespoke digital brand and mentorship portal with integrated consultation scheduling, generating a +280% lift in client enquiries.",
+                "image": "https://7venfox.co.uk/portfolio2.jpeg",
+                "creator": { "@id": "https://7venfox.co.uk/#organization" }
+              }
+            }
+          ]
         }
       ]
     }
@@ -141,6 +222,8 @@
       </a>
 
       <nav class="header-nav-pill">
+        <a href="/#services" class="nav-link">Services</a>
+        <a href="/#process" class="nav-link">Process</a>
         <div class="nav-dropdown">
           <button type="button" class="nav-link nav-dropdown-toggle" aria-expanded="false">
             Trades <span class="dropdown-caret">▾</span>
@@ -150,7 +233,8 @@
             <a href="electrician-website-design.html" class="nav-dropdown-item">Electrician Web Design</a>
             <a href="index1.html" class="nav-dropdown-item">Trade Case Studies</a>
           </div>
-        </div> active">Work</a>
+        </div>
+        <a href="index1.html" class="nav-link active">Work</a>
         <a href="contact.html" class="nav-link">Contact</a>
       </nav>
 
@@ -226,15 +310,16 @@
             </div>
           </div>
 
-          <h1 class="portfolio-title">
-            <span class="cyan-word">UK WEBSITE</span>
-            <span class="white-word">PROJECTS</span><br>
-            <span class="white-word">&amp; CASE</span>
-            <span class="cyan-word">STUDIES</span><span class="white-word">.</span>
+          <h1 class="portfolio-title" style="text-transform: uppercase;">
+            <span class="cyan-word">UK Website</span>
+            <span class="white-word">Projects</span><br>
+            <span class="white-word">&amp; Case</span>
+            <span class="cyan-word">Studies</span><span class="white-word">.</span>
           </h1>
           <p class="portfolio-desc">
-            Explore our UK website development and local SEO case studies for tradesmen and small businesses across plumbing, pest control, fitness, and booking platforms, or <a href="contact.html" style="color: #00ffff; text-decoration: underline;">book a free 15 minute strategy call</a>.
+            Explore our UK website development and local SEO case studies for tradesmen and small businesses across plumbing, pest control, fitness, and booking platforms, read our <a href="https://dev.to/7venfoxuk/how-we-built-a-99100-mobile-pagespeed-agency-site-with-33-agentic-browsing-zero-framework-bloat-5hf1" target="_blank" rel="noopener noreferrer" style="color: #00ffff; text-decoration: underline;">engineering breakdown on Dev.to</a>, or <a href="contact.html" style="color: #00ffff; text-decoration: underline;">book a free 15 minute strategy call</a>.
           </p>
+          <p style="color: var(--text-muted); font-size: 0.85rem; margin-top: 8px;"><time datetime="2026-12-29">Last updated: 29 December 2026</time></p>
         </header>
 
 
@@ -599,33 +684,33 @@
           // Web Development
         </span>
         <h2 id="modalTitle" style="font-size: 1.8rem; font-weight: 800; color: var(--text-pure); margin-bottom: 12px;">
-          Project Title
+          Case Study Overview
         </h2>
         <p id="modalDesc" style="color: var(--text-body); font-size: 0.95rem; line-height: 1.6; margin-bottom: 20px;">
-          Project description details.
+          Select any project card to inspect full architecture, performance benchmarks, and deliverables.
         </p>
 
         <!-- Metric Highlights -->
         <div class="modal-metric-grid">
           <div class="metric-box">
-            <span class="metric-val" id="metric1Val">+310%</span>
-            <span class="metric-lbl" id="metric1Lbl">Engagement</span>
+            <span class="metric-val" id="metric1Val">—</span>
+            <span class="metric-lbl" id="metric1Lbl">Primary Metric</span>
           </div>
           <div class="metric-box">
-            <span class="metric-val" id="metric2Val">0.3s</span>
-            <span class="metric-lbl" id="metric2Lbl">Velocity</span>
+            <span class="metric-val" id="metric2Val">—</span>
+            <span class="metric-lbl" id="metric2Lbl">Scope</span>
           </div>
           <div class="metric-box">
-            <span class="metric-val" id="metric3Val">+85%</span>
-            <span class="metric-lbl" id="metric3Lbl">Conversion</span>
+            <span class="metric-val" id="metric3Val">—</span>
+            <span class="metric-lbl" id="metric3Lbl">Outcome</span>
           </div>
         </div>
 
         <div style="margin-bottom: 24px;">
-          <h4
+          <h3
             style="font-size: 0.8rem; font-family: var(--font-display); color: var(--text-muted); letter-spacing: 1.5px; text-transform: uppercase; margin-bottom: 8px;">
             Engineered Tech Stack
-          </h4>
+          </h3>
           <div class="project-tags-row" id="modalTechRow"></div>
         </div>
 
