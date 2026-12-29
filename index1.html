@@ -54,6 +54,7 @@
     href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Orbitron:wght@600;700;800;900&family=Space+Grotesk:wght@500;700&display=swap"
     rel="stylesheet">
 
+  <link rel="preload" href="styles.css" as="style">
   <link rel="stylesheet" href="styles.css">
   <script type="application/ld+json">
     {
@@ -196,6 +197,34 @@
                 font-size: clamp(8px, 2.6vw, 10px) !important;
                 letter-spacing: 0.5px;
                 padding: 10px 12px !important;
+            }
+        }
+
+        /* CLS Prevention: Reserve Header & Filter Bar Height During Webfont Swap */
+        .portfolio-header {
+            min-height: 290px;
+        }
+        .portfolio-filter-bar {
+            min-height: 54px;
+        }
+        @media (max-width: 768px) {
+            .portfolio-header {
+                min-height: 400px;
+            }
+            .portfolio-badge {
+                white-space: nowrap;
+                font-size: clamp(8.5px, 2.4vw, 11px);
+            }
+            .portfolio-title {
+                font-size: clamp(22px, 6vw, 38px);
+                line-height: 1.15;
+            }
+            .portfolio-filter-bar {
+                min-height: 145px;
+            }
+            .filter-tab {
+                font-size: clamp(9.5px, 2.5vw, 11.5px);
+                padding: 8px 12px;
             }
         }
     </style>
@@ -821,7 +850,7 @@
 
   </div>
 
-  <script src="script.js"></script>
+  <script src="script.js" defer></script>
 </body>
 
 </html>
